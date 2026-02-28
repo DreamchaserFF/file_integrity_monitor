@@ -1,0 +1,17 @@
+{
+    "file 1.txt": {
+        "hash": "f359e740702fd06cf5e774239e751633",
+        "size": 24,
+        "modified": 1772291870.7312944
+    },
+    "file2.txt": {
+        "hash": "e59f7b353449612255d935a6c5fa3551",
+        "size": 36,
+        "modified": 1772301248.787985
+    },
+    "file4.txt": {
+        "hash": "2f541bc4bfa657c0f4045cec28015b85",
+        "size": 35,
+        "modified": 1772301561.5352688
+    }
+}
